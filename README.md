@@ -1,16 +1,55 @@
-## Hi there 👋
 
-<!--
-**maikolpl/maikolpl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hola, soy Maikol
 
-Here are some ideas to get you started:
+💻 Desarrollador Frontend en formación enfocado en React.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Sobre mí
+
+- Actualmente aprendiendo React y TypeScript
+- Construyendo proyectos reales (E-commerce, apps interactivas)
+- Mejorando habilidades en lógica y UI
+
+---
+
+## 🧠 Tecnologías
+
+- HTML
+- CSS
+- JavaScript
+- React
+- TypeScript
+- Git & GitHub
+
+---
+
+## 🔥 Proyecto principal
+
+### 🛒 Ecommerce React
+Aplicación de comercio electrónico con carrito, filtros, buscador y modo oscuro.
+
+👉 https://github.com/maikolpl/ecommerce-react
+
+---
+
+## 📂 Otros proyectos
+
+- 🎮 JavaScript basics (juegos y lógica)
+- 📋 To-do app
+- 🐍 Snake game
+
+👉 https://github.com/maikolpl/javascript-basics
+
+---
+
+## 📈 Actualmente
+
+🚧 Mejorando diseño responsive y UI  
+🚀 Preparándome para mi primer trabajo como frontend  
+
+---
+
+## 📫 Contacto
+
+- GitHub: https://github.com/maikolpl
